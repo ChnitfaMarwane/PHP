@@ -1,10 +1,24 @@
 # TP PHP — Développement Web Dynamique
 
-Ensemble des 6 Travaux Pratiques PHP / MySQL (XAMPP) organisés en modules indépendants avec un menu d'accueil commun (`index.php`).
-
-## Aperçu du menu principal
+Ensemble des 6 Travaux Pratiques PHP / MySQL organisés en modules indépendants avec un menu d'accueil commun (`index.php`).
 
 ![Menu principal TP PHP](assets/menu.png)
+
+## Prérequis et lancement (XAMPP)
+
+1. Ouvrir **XAMPP Control Panel** et démarrer **Apache** et **MySQL**.
+2. Placer le dossier `TP` dans `htdocs` (ex. `C:\xampp\htdocs\TP`).
+3. Ouvrir `http://localhost/TP/index.php` dans le navigateur.
+
+### Configuration de la base de données (`db.php`)
+
+Les bases de données (`tp_session`, `tp_crud`, `tp_chat`) et leurs tables sont créées automatiquement au premier accès avec les identifiants MySQL par défaut de XAMPP :
+
+- **Hôte :** `localhost`
+- **Utilisateur :** `root`
+- **Mot de passe :** *(vide)* `""`
+
+Si votre installation MySQL utilise d'autres identifiants, modifiez-les dans les fichiers `session/db.php`, `crud/db.php` et `chat/db.php`.
 
 ## Liste des TP
 
@@ -16,18 +30,6 @@ Ensemble des 6 Travaux Pratiques PHP / MySQL (XAMPP) organisés en modules indé
 | 4 | **CAPTCHA** | Génération dynamique d'un code aléatoire en image (GD / SVG) et vérification en session | [captcha/README.md](captcha/README.md) |
 | 5 | **CRUD** | Gestion d'étudiants (Create, Read, Update, Delete) avec MySQLi et requêtes préparées | [crud/README.md](crud/README.md) |
 | 6 | **Chat** | Messagerie en direct stockée en base MySQL avec actualisation automatique (`fetch`) | [chat/README.md](chat/README.md) |
-
-## Prérequis et lancement (XAMPP)
-
-1. Démarrer **MySQL** (et **Apache** si placé dans `htdocs`) depuis le **XAMPP Control Panel**.
-2. Les bases de données (`tp_session`, `tp_crud`, `tp_chat`) et leurs tables sont **créées automatiquement** au premier accès (identifiants XAMPP par défaut : `localhost`, `root`, mot de passe vide).
-3. Lancer le serveur PHP intégré depuis ce dossier :
-
-```powershell
-C:\xampp\php\php.exe -S localhost:8000
-```
-
-4. Ouvrir `http://localhost:8000/index.php` dans le navigateur.
 
 ## Sécurité appliquée
 
